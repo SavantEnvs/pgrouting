@@ -1,0 +1,6 @@
+project: savantenvs/pgrouting
+target: graph-algorithms
+cmds:
+  - cmd: /mayhem/fuzz_graph_algorithms
+    libfuzzer: true
+    timeout: 5

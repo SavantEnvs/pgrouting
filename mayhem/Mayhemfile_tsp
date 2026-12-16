@@ -1,0 +1,6 @@
+project: savantenvs/pgrouting
+target: tsp
+cmds:
+  - cmd: /mayhem/fuzz_tsp
+    libfuzzer: true
+    timeout: 5

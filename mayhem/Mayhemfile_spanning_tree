@@ -1,0 +1,6 @@
+project: savantenvs/pgrouting
+target: spanning-tree
+cmds:
+  - cmd: /mayhem/fuzz_spanning_tree
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/pgrouting
+target: vrp
+cmds:
+  - cmd: /mayhem/fuzz_vrp
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vrp/testsuite

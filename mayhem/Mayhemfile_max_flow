@@ -1,0 +1,6 @@
+project: savantenvs/pgrouting
+target: max-flow
+cmds:
+  - cmd: /mayhem/fuzz_max_flow
+    libfuzzer: true
+    timeout: 5

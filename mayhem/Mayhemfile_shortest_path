@@ -1,0 +1,9 @@
+project: savantenvs/pgrouting
+target: shortest-path
+cmds:
+  - cmd: /mayhem/fuzz_shortest_path
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/shortest-path/testsuite

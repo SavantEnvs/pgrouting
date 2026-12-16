@@ -1,0 +1,6 @@
+project: savantenvs/pgrouting
+target: astar
+cmds:
+  - cmd: /mayhem/fuzz_astar
+    libfuzzer: true
+    timeout: 5
